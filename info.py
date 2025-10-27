@@ -12,9 +12,9 @@ def is_enabled(value, default):
 
 # Bot information
 SESSION = environ.get('SESSION', 'Media_search')
-API_ID = int(environ.get('API_ID', ''))
-API_HASH = environ.get('API_HASH', '')
-BOT_TOKEN = environ.get('BOT_TOKEN', "")
+API_ID = int(environ.get('API_ID', '29308940'))
+API_HASH = environ.get('API_HASH', '666df5578043cc906ec8f25b05c2f1cb')
+BOT_TOKEN = environ.get('BOT_TOKEN', "8493075779:AAHs2AOHWxmcUjcP4ZIZ69_xKW0QFYWr4fw")
 
 # Bot settings
 CACHE_TIME = int(environ.get('CACHE_TIME', 300))
